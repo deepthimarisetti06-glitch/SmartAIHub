@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Workflow Automation</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>🤖 SmartAI Hub</h2>
+
+<ul>
+<li><a href="/dashboard">Dashboard</a></li>
+</ul>
+
+</nav>
+
+<div class="dashboard">
+
+<h1>⚙️ Autonomous Workflow</h1>
+
+<p>Describe the workflow to automate.</p>
+
+<textarea rows="6" placeholder="Example: Approve leave request automatically"></textarea>
+
+<button onclick="startWorkflow()">Start Workflow</button>
+
+<div id="output" class="output-box">
+    AI responses will appear here...
+</div>
+
+<br>
+
+<button onclick="copyResponse()">
+    📋 Copy Response
+</button>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

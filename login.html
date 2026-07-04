@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SmartAI Hub</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <h2>🤖 SmartAI Hub</h2>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+    </ul>
+</nav>
+
+<div class="dashboard">
+
+    <h1>Welcome Back 👋</h1>
+
+    <p style="text-align:center;">
+        Login to access your AI Business Assistant
+    </p>
+
+    <input
+        type="text"
+        id="username"
+        placeholder="Enter Username">
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Enter Password">
+
+    <button onclick="login()" style="width:100%;">
+        Login
+    </button>
+
+    <br><br>
+
+    <p style="text-align:center;color:#666;">
+        Demo Login
+    </p>
+
+    <p style="text-align:center;font-weight:bold;">
+        Username: Deepthi<br>
+        Password: 1234567890
+    </p>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

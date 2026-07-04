@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartAI Hub Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+
+    <h2>🤖 SmartAI Hub</h2>
+
+    <ul>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/employee">Employee</a></li>
+        <li><a href="/knowledge">Knowledge</a></li>
+        <li><a href="/document">Documents</a></li>
+        <li><a href="/">Logout</a></li>
+    </ul>
+
+</nav>
+
+<!-- Hero Section -->
+
+<div class="hero">
+
+    <h1>Welcome to SmartAI Hub</h1>
+
+    <p>
+        AI Automation & Intelligent Business Assistant powered by
+        Google Gemini AI.
+    </p>
+
+</div>
+
+<!-- System Status -->
+
+<div class="dashboard">
+
+    <h2>📊 System Status</h2>
+
+    <div class="features">
+
+        <div class="card">
+            <h3>🟢 Online</h3>
+            <p>Gemini AI Connected</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Active</h3>
+            <p>6 AI Modules Ready</p>
+        </div>
+
+        <div class="card">
+            <h3>🔒 Secure</h3>
+            <p>Flask Backend Running</p>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- AI Modules -->
+
+<div class="dashboard">
+
+    <h2>🚀 AI Business Modules</h2>
+
+    <div class="features">
+
+        <div class="card" onclick="window.location.href='/employee'">
+
+            <h3>👨‍💼 AI Employee Copilot</h3>
+
+            <p>
+                Automate employee tasks using Gemini AI.
+            </p>
+
+        </div>
+
+        <div class="card" onclick="window.location.href='/customer-support'">
+
+            <h3>💬 AI Customer Support</h3>
+
+            <p>
+                Instantly answer customer questions.
+            </p>
+
+        </div>
+
+        <div class="card" onclick="window.location.href='/knowledge'">
+
+            <h3>📚 Knowledge Assistant</h3>
+
+            <p>
+                Search company knowledge with AI.
+            </p>
+
+        </div>
+
+        <div class="card" onclick="window.location.href='/document'">
+
+            <h3>📄 Document Generator</h3>
+
+            <p>
+                Generate emails, reports and business documents.
+            </p>
+
+        </div>
+
+        <div class="card" onclick="window.location.href='/workflow'">
+
+            <h3>⚙️ Workflow Automation</h3>
+
+            <p>
+                Automate repetitive business processes.
+            </p>
+
+        </div>
+
+        <div class="card" onclick="window.location.href='/personalization'">
+
+            <h3>🎯 AI Personalization</h3>
+
+            <p>
+                Generate personalized recommendations.
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Activity -->
+
+<div class="dashboard">
+
+    <h2>📈 Today's Activity</h2>
+
+    <div class="features">
+
+        <div class="card">
+
+            <h3>120+</h3>
+
+            <p>AI Requests Processed</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>48</h3>
+
+            <p>Documents Generated</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>95%</h3>
+
+            <p>Customer Satisfaction</p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Footer -->
+
+<footer>
+
+    <p>
+        © 2026 SmartAI Hub | AI Business Automation Platform
+    </p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+
+</html>

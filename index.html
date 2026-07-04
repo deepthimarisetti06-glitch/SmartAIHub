@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartAI Hub</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<nav>
+    <h2>🤖 SmartAI Hub</h2>
+
+    <ul>
+        <li><a href="/">Home</a></li>
+        <li><a href="/login">Login</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+
+    <h1>Welcome to SmartAI Hub</h1>
+
+    <p>
+        Empower your business with Artificial Intelligence.
+        Automate tasks, generate documents, assist employees,
+        answer customer queries, and personalize experiences —
+        all from one intelligent platform.
+    </p>
+
+    <button onclick="goToLogin()">Get Started</button>
+
+</div>
+
+<div class="features">
+
+    <div class="card">
+        <h3>🤖 AI Employee Copilot</h3>
+        <p>Automates employee tasks and boosts productivity.</p>
+    </div>
+
+    <div class="card">
+        <h3>💬 Customer Support</h3>
+        <p>Instantly responds to customer questions using AI.</p>
+    </div>
+
+    <div class="card">
+        <h3>📄 Document Generator</h3>
+        <p>Create reports, invoices, letters and emails in seconds.</p>
+    </div>
+
+    <div class="card">
+        <h3>📚 Knowledge Assistant</h3>
+        <p>Retrieve company information quickly and accurately.</p>
+    </div>
+
+    <div class="card">
+        <h3>⚙️ Workflow Automation</h3>
+        <p>Automate repetitive business processes with AI.</p>
+    </div>
+
+    <div class="card">
+        <h3>🎯 AI Personalization</h3>
+        <p>Deliver personalized recommendations to every customer.</p>
+    </div>
+
+</div>
+
+<footer>
+
+    <h3>SmartAI Hub</h3>
+
+    <p>
+        Intelligent Business Automation Platform powered by Artificial Intelligence.
+    </p>
+
+    <br>
+
+    <p>© 2026 SmartAI Hub | Hackathon Project</p>
+
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

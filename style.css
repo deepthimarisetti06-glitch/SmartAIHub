@@ -1,0 +1,234 @@
+/* ==============================
+   SMARTAI HUB - STYLE.CSS
+============================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    min-height:100vh;
+}
+
+/* NAVBAR */
+
+nav{
+    background:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 50px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    position:sticky;
+    top:0;
+}
+
+nav h2{
+    color:#2563eb;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:bold;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#2563eb;
+}
+
+/* HERO */
+
+.hero{
+    text-align:center;
+    color:white;
+    padding:70px 20px;
+}
+
+.hero h1{
+    font-size:50px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    font-size:20px;
+    max-width:800px;
+    margin:auto;
+    line-height:1.6;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+    width:90%;
+    max-width:1200px;
+    margin:35px auto;
+    background:white;
+    border-radius:20px;
+    padding:35px;
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.dashboard h2{
+    color:#2563eb;
+    margin-bottom:25px;
+}
+
+/* GRID */
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+/* CARDS */
+
+.card{
+    background:#f8fafc;
+    border-radius:18px;
+    padding:30px;
+    text-align:center;
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+    transition:.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 30px rgba(37,99,235,.25);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#555;
+    line-height:1.6;
+}
+
+/* INPUTS */
+
+input,
+textarea,
+select{
+    width:100%;
+    padding:15px;
+    margin-top:15px;
+    border-radius:12px;
+    border:1px solid #ccc;
+    font-size:16px;
+    outline:none;
+}
+
+textarea{
+    min-height:180px;
+    resize:vertical;
+}
+
+/* BUTTON */
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:30px;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1d4ed8;
+    transform:scale(1.05);
+}
+
+/* OUTPUT */
+
+.output-box{
+    margin-top:25px;
+    background:#f8fafc;
+    border-left:5px solid #2563eb;
+    border-radius:12px;
+    padding:20px;
+    min-height:120px;
+    line-height:1.7;
+    white-space:pre-wrap;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* LOGIN */
+
+.login-box{
+    width:420px;
+    margin:80px auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 15px 30px rgba(0,0,0,.2);
+}
+
+.login-box h1{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+.login-box h2{
+    margin-bottom:20px;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    color:white;
+    padding:30px;
+    font-size:15px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:34px;
+    }
+
+    .dashboard{
+        width:95%;
+    }
+
+    .login-box{
+        width:90%;
+    }
+}

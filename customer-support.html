@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Customer Support</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h2>🤖 SmartAI Hub</h2>
+    <ul>
+        <li><a href="/dashboard">Dashboard</a></li>
+    </ul>
+</nav>
+
+<div class="dashboard">
+    <h1>💬 AI Customer Support</h1>
+
+    <p>Enter a customer question.</p>
+
+    <textarea id="customerQuery" rows="6" placeholder="Type customer query..."></textarea>
+
+    <button onclick="customerSupport()">Answer Query</button>
+
+    <div id="output" class="output-box">
+    AI responses will appear here...
+</div>
+
+<br>
+
+<button onclick="copyResponse()">
+    📋 Copy Response
+</button>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

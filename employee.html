@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Employee Copilot</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<nav>
+    <h2>🤖 SmartAI Hub</h2>
+    <ul>
+        <li><a href="/dashboard">Dashboard</a></li>
+    </ul>
+</nav>
+
+<div class="dashboard">
+    <h1>👨‍💼 AI Employee Copilot</h1>
+
+    <p>Describe the employee task you want AI to help with.</p>
+
+    <textarea id="employeeTask" rows="6" placeholder="Example: Prepare today's meeting agenda"></textarea>
+
+    <button onclick="startAssistant()">Start Assistant</button>
+
+    <div id="output" class="output-box">
+    AI responses will appear here...
+</div>
+
+<br>
+
+<button onclick="copyResponse()">
+    📋 Copy Response
+</button>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

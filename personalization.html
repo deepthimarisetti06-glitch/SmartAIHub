@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>AI Personalization</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>🤖 SmartAI Hub</h2>
+
+<ul>
+
+<li><a href="/dashboard">Dashboard</a></li>
+
+</ul>
+
+</nav>
+
+<div class="dashboard">
+
+<h1>🎯 AI Personalization</h1>
+
+<p>Generate personalized recommendations.</p>
+
+<textarea rows="6" placeholder="Describe customer preferences..."></textarea>
+
+<button onclick="personalize()">Generate Recommendations</button>
+
+<div id="output" class="output-box">
+    AI responses will appear here...
+</div>
+
+<br>
+
+<button onclick="copyResponse()">
+    📋 Copy Response
+</button>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
